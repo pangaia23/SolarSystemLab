@@ -49,7 +49,6 @@ if __name__ == '__main__':
     )
     solar_system.add_planet(mercury)
 
-    # Venus: Second planet (distance = 55)
     venus = Planet(
         name="Venus",
         radius=45.0,
