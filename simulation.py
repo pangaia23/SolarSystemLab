@@ -33,11 +33,9 @@ if __name__ == '__main__':
     solar_system = SolarSystem()
     simulation = Simulation(solar_system, 1000, 1000, 200000)
 
-    # Create the Sun at the center (0, 0)
     sol = Sun("SOL", 5000, 1000000000000000, 5800, 0, 0)
     solar_system.add_sun(sol)
 
-    # Mercury: Closest to the Sun (distance = 35), fastest orbit
     mercury = Planet(
         name="Mercury",
         radius=25.0,
@@ -65,7 +63,6 @@ if __name__ == '__main__':
     )
     solar_system.add_planet(venus)
 
-    # Earth: Third planet (distance = 75)
     earth = Planet(
         name="Earth",
         radius=50.0,
@@ -79,7 +76,6 @@ if __name__ == '__main__':
     )
     solar_system.add_planet(earth)
 
-    # Mars: Fourth planet (distance = 115)
     mars = Planet(
         name="Mars",
         radius=35.0,
@@ -93,7 +89,6 @@ if __name__ == '__main__':
     )
     solar_system.add_planet(mars)
 
-    # Jupiter: Gas giant far out (distance = 220), slowest orbit
     jupiter = Planet(
         name="Jupiter",
         radius=90.0,
